@@ -1,0 +1,120 @@
+/* IL CERCHIO CHE SI APRE */
+
+.circle {
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+  border: 1px solid var(--verderame);   /* Filetto continuo e sottile */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 100px;
+  position: relative;
+}
+
+.opener { /* Cerchio piccolo al centro della circonferenza */
+  height: 54px;
+  width: 54px;
+  border-radius: 50%;
+  border: 1px solid var(--verderame);
+  background-color: var(--bianco);
+  color: var(--ottanio);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: absolute;
+  z-index: 2;
+  transition: transform 0.7s ease, background-color 0.4s ease, color 0.4s ease;
+}
+
+.opener:hover {
+  background-color: var(--ottanio);
+  color: var(--cipria);
+}
+
+.moved { /* Cerchi che stanno sotto l'opener */
+  height: 54px;
+  width: 54px;
+  border-radius: 50%;
+  border: 2px solid var(--filo-chiaro);
+  cursor: pointer;
+  position: absolute;
+  z-index: 1;
+  transition: transform 0.7s ease, border-color 0.4s ease;
+  background-position: center;
+  background-size: cover;
+}
+
+.moved:hover {
+   border: 4px solid var(--ottanio);
+}
+
+
+/* LA CARTA CHE SI GIRA */
+
+.flip-card {
+  height: 400px;
+  width: 300px;
+  perspective: 1200px; /* crea un effetto di profondità 3D quando uso trasformazioni come rotateX(), rotateY() ecc */
+}
+
+.flip-card:hover > .inner { /* Il figlio diretto ruota */
+  transform: rotateY(180deg);
+}
+
+.inner {
+  height: 100%;
+  width: 100%;
+  border: 1px solid var(--filo-chiaro);
+  position: relative;
+  border-radius: 10px;
+  transition: transform 0.7s ease;
+  transform-style: preserve-3d; /* La metto per usare "backface-visibility: hidden" negli altri inner per eliminare la parte dietro della card */ 
+}
+
+.inner-face,
+.inner-back {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  backface-visibility: hidden;
+  border-radius: 10px;
+  background-color: var(--bianco);
+}
+
+.inner-face {
+  background-position: center;
+  background-size: cover; /* mi tiene l'immagine nella card*/
+  background-repeat: no-repeat;
+}
+
+.inner-back {
+  transform: rotateY(180deg);
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.inner-back .h3 {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Filetto sotto il nome */
+.inner-back .h3::after {
+  content: "";
+  display: block;
+  width: 36px;
+  height: 1px;
+  background-color: var(--cipria);
+  margin: 1rem auto 0;
+}
+
+.inner-back .lead {
+  font-size: 0.95rem;
+  color: rgba(15, 45, 55, 0.75);
+}

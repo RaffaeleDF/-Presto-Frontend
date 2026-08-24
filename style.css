@@ -1,0 +1,560 @@
+
+/* R&D GIOIELLI - CSS generale */
+
+:root {
+  /* I tre colori del marchio da me creato */
+  --ottanio: #0F2D37;
+  --verderame: #3B8181;
+  --cipria: #EFB4A4;
+
+  /* Neutri di servizio, derivati dal fondo del logo */
+  --salvia: #EDEEE8;
+  --salvia-scura: #D8DAD1;
+  --bianco: #FBFBF9;
+
+  /* Trasparenze per i filetti */
+  --filo-chiaro: rgba(15, 45, 55, 0.12);
+  --filo-scuro: rgba(251, 251, 249, 0.18);
+}
+
+/* Per agevolarmi nelle modifiche future */
+* {
+  box-sizing: border-box; /* width/height includono padding e bordo */
+}
+
+/* Font per i titoli */
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  font-family: "Bodoni Moda", serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.15; /* Distanza tra le righe */
+}
+
+/*html {
+  background-color: var(--ottanio);
+}*/
+
+/* Uso il font nel body in modo da sfruttare l'ereditarietà, dato che * assegna la proprietà a ogni elemento */
+body {
+  background-color: var(--salvia);
+  color: var(--ottanio);
+  margin: 0px;
+  font-family: "Jost", sans-serif;
+  font-weight: 300;
+ 
+  /* Si riferisce alla dimensione dell'elemento radice, cioè <html>, 1rem sul body vale il default del browser, in genere 16px. Metto rem perchè se un utente ha 
+  ingrandito il carattere predefinito nelle impostazioni del browser, cosa che fanno le persone ipovedenti, 1rem segue quella preferenza. Scrivendo 16px invece la 
+  annullerei */
+  font-size: 1rem; 
+
+  line-height: 1.7; /* Distanza tra le righe */
+  letter-spacing: 0.02em;
+}
+
+/* UTILITY DI MARCHIO */
+
+.color-ottanio   { color: var(--ottanio); }
+.color-verderame { color: var(--verderame); }
+.color-cipria    { color: var(--cipria); }
+
+.bg-ottanio   { background-color: var(--ottanio); }
+.bg-verderame { background-color: var(--verderame); }
+.bg-cipria    { background-color: var(--cipria); }
+.bg-salvia    { background-color: var(--salvia); }
+
+/* L'occhiello: la firma tipografica del sito */
+.occhiello {
+  font-family: "Jost", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.35em;
+  color: var(--verderame);
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+/* Filetto sottile sotto i titoli di sezione */
+.filetto::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 2px;
+  background-color: var(--cipria);
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Prendo l'elemento che ha contemporaneamente le classi filetto e text-center */
+.filetto.text-center::after { 
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Testate pagine ulteriori index.html */
+.testata-pagina {
+  background-color: var(--ottanio);
+  padding: 9rem 0 4rem;   /* i 9rem in alto compensano la navbar fissa */
+  margin-bottom: 3rem;
+}
+
+.testata-pagina h1,
+.testata-pagina .lead {
+  color: var(--bianco);
+}
+
+.testata-pagina .occhiello {
+  color: var(--cipria);
+}
+
+
+/* NAVBAR */
+
+.navbar {
+  background-color: var(--salvia);
+  border-bottom: 1px solid var(--filo-chiaro);
+  height: 110px;
+  margin-left: 0px;
+  margin-right: 0px;
+  align-items: center;
+  transition: height 0.5s ease, background-color 0.5s ease; /* durata: mezzo secondo - ease: velocità dell'animazione: parte e arriva gradualmente*/
+}
+
+.collapse-color { /* backgroung navbar*/
+  background-color: var(--salvia);
+}
+
+.logo-custom {
+  height: 80px;
+  transition: height 0.5s ease;
+}
+
+.navbar.ridotta .logo-custom { /* La classe ridotta la aggiungo con JS */
+  height: 60px;
+}
+
+.navbar-toggler { /* Icona di dx*/
+  border: none;
+  margin: 0px;
+  line-height: 1;
+  padding: 0px 0px;
+  font-size: 2.50rem;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar a {
+  color: var(--ottanio);
+  font-size: 0.80rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  text-decoration: none;
+  padding: 0.5rem 1.25rem;
+  position: relative;
+}
+
+/* Sottolineatura che cresce dal centro */
+.navbar a::after {
+  content: ""; /* necessario per far comparire lo pseudo-elemento ::after */
+  position: absolute;
+  left: 50%; /* La linea viene posizionata partendo dal 50% della larghezza del link, cioè dal centro */
+  bottom: 0.2rem;
+  width: 0; /* All'inizio la linea ha larghezza zero */
+  height: 1px; /* Altezza della linea */
+  background-color: var(--verderame);
+  transition: width 0.4s ease, left 0.4s ease;
+}
+
+.navbar a:hover {
+  color: var(--verderame);
+}
+
+.navbar a:hover::after { /*Quando passo il mouse sopra un link della navbar, modifica la sua linea ::after */ 
+  width: calc(100% - 2.5rem); /* Così tolgo 1.25 da entrambi i lati */
+  left: 1.25rem; /* 1.25rem + linea + 1.25rem = 100% */
+}
+
+.togglericon { /* Colore icona a dx*/
+  color: var(--ottanio);
+}
+
+#btncollapse {
+  transform: rotate(0deg); /* Inizia in posizione ruotata */
+  transition: transform 0.5s ease;
+}
+
+@media screen and (max-width: 767.98px) {
+  
+   .navbar a::after {
+    display: none;
+  }
+
+   .navbar a {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--filo-chiaro);
+  }
+
+  .navbar-nav .nav-item:last-child a {
+    border-bottom: none;
+  }
+
+
+}
+
+
+/* HEADER / HERO */
+
+.header {
+  background-color: var(--ottanio);
+  background-image: linear-gradient(rgba(15, 45, 55, 0.55), rgba(15, 45, 55, 0.75)), url(./assets/sfondoP.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+.h1-custom {
+  color: var(--bianco);
+  font-weight: 400;
+  text-shadow: none;
+}
+
+.header .occhiello {
+  color: var(--cipria);
+}
+
+.header p {
+  color: rgba(251, 251, 249, 0.75);
+}
+
+
+@media screen and (min-width: 768px) {
+  
+   .header {
+  background-color: var(--ottanio);
+  background-image:
+    linear-gradient(rgba(15, 45, 55, 0.55), rgba(15, 45, 55, 0.75)),
+    url(./assets/sfondoP.jpg);
+  background-position: center 40%; /* Il secondo valore dice quale parte dell'immagine allineare: 0% mostra il bordo superiore, 50% il centro, 100% il bordo inferiore. Un valore più basso di 50% fa scendere l'immagine, mostrandone la parte alta */
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+}
+
+/* BOTTONI */
+
+/* Bottone pieno: l'azione principale */
+.btn-custom {
+  background-color: var(--cipria);
+  border: 1px solid var(--cipria);
+  border-radius: 0;
+  color: var(--ottanio);
+  font-size: 0.75rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  padding: 0.95rem 2.4rem;
+  margin: 0 0.5rem;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.btn-custom:hover {
+  background-color: transparent;
+  border-color: var(--cipria);
+  color: var(--cipria);
+}
+
+/* Bottone secondario (per una maggiore user experience) */
+.btn-outline-custom {
+  background-color: transparent;
+  border: 1px solid var(--filo-scuro);
+  border-radius: 0;
+  color: var(--bianco);
+  font-size: 0.75rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  padding: 0.95rem 2.4rem;
+  margin: 0 0.5rem;
+  transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+
+.btn-outline-custom:hover {
+  background-color: var(--bianco);
+  border-color: var(--bianco);
+  color: var(--ottanio);
+}
+
+/* Bottoni social */
+.buttonSocial {
+    display: inline-block;
+    height: 40px;
+    width: 180px;
+    background-color: var(--ottanio);
+    border: 1px solid  var(--cipria);
+    text-transform: uppercase;
+    color: var(--cipria);
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.4s;
+    position: relative;
+}
+
+.buttonSocial:hover{
+    border: none;
+    transform: scale(1.4);
+    
+}
+
+.links{
+    position: absolute;
+    height: 40px;
+    width: 180px;
+    background-color: var(--ottanio);
+    left: -1px;
+    top: -1px;
+    opacity: 0;
+    transition: 0.4s;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.buttonSocial:hover .links{
+    opacity: 1;
+  
+}
+
+a.buttonSocial-box{
+    width: 30px;
+    height: 30px;
+    background-color: var(--verderame);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--cipria);
+    transition: 1s;
+    font-size: 15px
+}
+
+
+a.buttonSocial-box:hover{
+    transform: rotateZ(45deg);
+}
+
+a.buttonSocial-box svg,
+a.buttonSocial-box i{ /* Non scrivo solo "a.buttonSocial-box i" perchè I kit JS (kit.fontawesome.com) di default lavorano in modalità SVG: lo script trova gli <i> e li sostituisce con elementi <svg> veri e propri*/
+    transition: 1s;
+}
+
+a.buttonSocial-box:hover svg,
+a.buttonSocial-box:hover i{
+    transform: rotateZ(-45deg);
+}
+
+
+/* SEZIONI DELLA HOME */
+
+/* Le due colonne sotto la hero: niente bordo, solo un filetto */
+.col-custom {
+  background-color: var(--bianco);
+  border: 2px solid var(--filo-chiaro);
+  padding: 2.5rem 2rem;
+  position: relative;
+  top: -50px;
+  text-align: justify;
+  hyphens: auto;
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+
+.col-custom:hover {
+  box-shadow: 0 18px 40px rgba(15, 45, 55, 0.10);
+  transform: translateY(-4px);
+}
+
+.col-custom i {
+  color: var(--verderame);
+}
+
+/* CONTATORI */
+.counter-custom {
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--verderame);
+  min-width: 5rem; /* incolonna i numeri anche se hanno cifre diverse */
+  text-align: right;
+}
+
+.etichetta-numero {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: rgba(15, 45, 55, 0.7);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;   /* spinge etichetta e numero ai due estremi */
+  gap: 1.5rem;
+  margin: 0;
+}
+
+.riga-numero {
+  padding: 1rem 0rem;
+  border-bottom: 1px solid var(--filo-chiaro);
+}
+
+.cornice-immagine { /* L'immagine sconfina leggermente, per rompere la griglia */
+  position: relative;
+}
+
+.cornice-immagine::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  width: 120px;
+  height: 120px;
+  border-top: 1px solid var(--cipria);
+  border-left: 1px solid var(--cipria);
+  z-index: -1;
+}
+
+/* SWIPER - RECENSIONI */
+
+.swiper{
+  overflow: hidden;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0rem 0rem 3rem;
+}
+
+.cardreview {
+  min-height: 220px;
+  width: 100%;
+  max-width: 420px;
+  background-color: var(--bianco);
+  border: 3px solid var(--filo-chiaro);
+  border-radius: 0;
+  padding: 2.25rem 2rem;
+}
+
+.cardreview .h4 {
+  font-size: 1.50rem;
+}
+
+.cardreview .lead {
+  font-style: italic;
+  color: rgba(15, 45, 55, 0.75);
+  font-weight: 300;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+  color: var(--verderame);
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+  font-size: 1.6rem;
+  transition: 0.3s;
+}
+
+.swiper-button-prev:hover::after,
+.swiper-button-next:hover::after {
+  font-size: 2.3rem;
+}
+
+
+/* FOOTER */
+
+footer {
+  background-color: var(--ottanio);
+  border: none;
+  color: var(--salvia);
+  padding: 2rem 0 2rem;
+}
+
+footer .h4 {
+  color: var(--bianco);
+  font-size: 1.3rem;
+}
+
+footer p {
+  color: rgba(237, 238, 232, 0.7);
+  font-size: 0.9rem;
+  padding: 0;
+  margin: 3px;
+}
+
+footer a {
+  color: rgba(237, 238, 232, 0.7);
+  font-size: 0.85rem;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+  padding: 0;
+  margin: 3px;
+  transition: color 0.4s ease;
+}
+
+a.custom-link-f:hover {
+  color: var(--cipria);
+  text-shadow: none;
+}
+
+@media screen and (max-width: 767.98px) {
+
+  /* Il bottone perde bordo, dimensioni fisse e testo */
+  .buttonSocial {
+    height: auto;
+    width: auto;
+    border: none;
+    background-color: transparent;
+    padding: 0;
+  }
+
+  /* La scritta "Contattaci" sparisce */
+  .buttonSocial > span {
+    display: none;
+  }
+
+  /* Il pannello esce dal posizionamento assoluto e diventa sempre visibile */
+  .links {
+    position: static;
+    opacity: 1;
+    height: auto;
+    width: auto;
+    background-color: transparent;
+    gap: 1rem;
+  }
+
+  /* Niente rotazione al tocco */
+  .buttonSocial:hover {
+    transform: none;
+  }
+
+  a.buttonSocial-box:hover{
+    transform: none;
+  }
+
+  a.buttonSocial-box svg,
+  a.buttonSocial-box i{ 
+      transition: none;
+  }
+
+  a.buttonSocial-box:hover svg,
+  a.buttonSocial-box:hover i{
+      transform: none;
+  }
+
+  
+}

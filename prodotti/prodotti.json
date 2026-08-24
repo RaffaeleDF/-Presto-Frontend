@@ -1,0 +1,302 @@
+[
+    {
+        "id": 1,
+        "name": "Anello solitario Aurora",
+        "category": "Anelli",
+        "price": "890.00"
+    },
+    {
+        "id": 2,
+        "name": "Anello veretta Ginevra",
+        "category": "Anelli",
+        "price": "1240.00"
+    },
+    {
+        "id": 3,
+        "name": "Anello fascia martellata",
+        "category": "Anelli",
+        "price": "320.00"
+    },
+    {
+        "id": 4,
+        "name": "Anello trilogy con zaffiri, oro rosa e oro bianco",
+        "category": "Anelli",
+        "price": "2150.00"
+    },
+    {
+        "id": 5,
+        "name": "Anello foglia di ginkgo",
+        "category": "Anelli",
+        "price": "285.00"
+    },
+    {
+        "id": 6,
+        "name": "Anello con topazio azzurro",
+        "category": "Anelli",
+        "price": "460.00"
+    },
+    {
+        "id": 7,
+        "name": "Anello chevalier inciso",
+        "category": "Anelli",
+        "price": "680.00"
+    },
+    {
+        "id": 8,
+        "name": "Anello sottile con zircone",
+        "category": "Anelli",
+        "price": "145.00"
+    },
+    {
+        "id": 9,
+        "name": "Anello smeraldo taglio ovale",
+        "category": "Anelli",
+        "price": "3480.00"
+    },
+    {
+        "id": 10,
+        "name": "Anello intreccio Marea",
+        "category": "Anelli",
+        "price": "540.00"
+    },
+    {
+        "id": 11,
+        "name": "Collana punto luce Stella",
+        "category": "Collane",
+        "price": "410.00"
+    },
+    {
+        "id": 12,
+        "name": "Girocollo maglia veneziana",
+        "category": "Collane",
+        "price": "295.00"
+    },
+    {
+        "id": 13,
+        "name": "Collana perle Akoya",
+        "category": "Collane",
+        "price": "1680.00"
+    },
+    {
+        "id": 14,
+        "name": "Collana lunga a catena rolo",
+        "category": "Collane",
+        "price": "220.00"
+    },
+    {
+        "id": 15,
+        "name": "Collana con pendente a goccia",
+        "category": "Collane",
+        "price": "630.00"
+    },
+    {
+        "id": 16,
+        "name": "Girocollo rigido Luna",
+        "category": "Collane",
+        "price": "380.00"
+    },
+    {
+        "id": 17,
+        "name": "Collana multifilo Ondina",
+        "category": "Collane",
+        "price": "740.00"
+    },
+    {
+        "id": 18,
+        "name": "Collana con zaffiro centrale",
+        "category": "Collane",
+        "price": "2290.00"
+    },
+    {
+        "id": 19,
+        "name": "Collana sottile con targhetta",
+        "category": "Collane",
+        "price": "165.00"
+    },
+    {
+        "id": 20,
+        "name": "Bracciale tennis classico",
+        "category": "Bracciali",
+        "price": "1950.00"
+    },
+    {
+        "id": 21,
+        "name": "Bracciale rigido Cerchio",
+        "category": "Bracciali",
+        "price": "420.00"
+    },
+    {
+        "id": 22,
+        "name": "Bracciale maglia grumetta",
+        "category": "Bracciali",
+        "price": "580.00"
+    },
+    {
+        "id": 23,
+        "name": "Bracciale con charm a cuore",
+        "category": "Bracciali",
+        "price": "190.00"
+    },
+    {
+        "id": 24,
+        "name": "Bracciale intrecciato Salso",
+        "category": "Bracciali",
+        "price": "260.00"
+    },
+    {
+        "id": 25,
+        "name": "Bracciale a scaletta con diamanti",
+        "category": "Bracciali",
+        "price": "3120.00"
+    },
+    {
+        "id": 26,
+        "name": "Bracciale corda e argento",
+        "category": "Bracciali",
+        "price": "85.00"
+    },
+    {
+        "id": 27,
+        "name": "Bracciale rigido inciso a mano",
+        "category": "Bracciali",
+        "price": "690.00"
+    },
+    {
+        "id": 28,
+        "name": "Orecchini a lobo punto luce",
+        "category": "Orecchini",
+        "price": "340.00"
+    },
+    {
+        "id": 29,
+        "name": "Orecchini cerchio piccolo",
+        "category": "Orecchini",
+        "price": "125.00"
+    },
+    {
+        "id": 30,
+        "name": "Orecchini pendenti Cascata",
+        "category": "Orecchini",
+        "price": "720.00"
+    },
+    {
+        "id": 31,
+        "name": "Orecchini perla singola",
+        "category": "Orecchini",
+        "price": "280.00"
+    },
+    {
+        "id": 32,
+        "name": "Orecchini a goccia con rubino",
+        "category": "Orecchini",
+        "price": "1450.00"
+    },
+    {
+        "id": 33,
+        "name": "Orecchini cerchio grande martellato",
+        "category": "Orecchini",
+        "price": "210.00"
+    },
+    {
+        "id": 34,
+        "name": "Orecchini ear cuff Foglia",
+        "category": "Orecchini",
+        "price": "95.00"
+    },
+    {
+        "id": 35,
+        "name": "Orecchini chandelier Notturno",
+        "category": "Orecchini",
+        "price": "980.00"
+    },
+    {
+        "id": 36,
+        "name": "Orecchini a bottone con zirconi",
+        "category": "Orecchini",
+        "price": "155.00"
+    },
+    {
+        "id": 37,
+        "name": "Fede classica comoda 4mm",
+        "category": "Fedi",
+        "price": "460.00"
+    },
+    {
+        "id": 38,
+        "name": "Fede francesina 3mm",
+        "category": "Fedi",
+        "price": "390.00"
+    },
+    {
+        "id": 39,
+        "name": "Fede sarda intrecciata",
+        "category": "Fedi",
+        "price": "620.00"
+    },
+    {
+        "id": 40,
+        "name": "Fede mantovana bicolore",
+        "category": "Fedi",
+        "price": "710.00"
+    },
+    {
+        "id": 41,
+        "name": "Fede satinata con diamante",
+        "category": "Fedi",
+        "price": "1180.00"
+    },
+    {
+        "id": 42,
+        "name": "Fede piatta incisa a bulino",
+        "category": "Fedi",
+        "price": "540.00"
+    },
+    {
+        "id": 43,
+        "name": "Ciondolo albero della vita",
+        "category": "Ciondoli",
+        "price": "130.00"
+    },
+    {
+        "id": 44,
+        "name": "Ciondolo medaglia incisa",
+        "category": "Ciondoli",
+        "price": "175.00"
+    },
+    {
+        "id": 45,
+        "name": "Ciondolo cuore in oro rosa",
+        "category": "Ciondoli",
+        "price": "240.00"
+    },
+    {
+        "id": 46,
+        "name": "Ciondolo iniziale personalizzato",
+        "category": "Ciondoli",
+        "price": "110.00"
+    },
+    {
+        "id": 47,
+        "name": "Ciondolo cammeo di Torre del Greco",
+        "category": "Ciondoli",
+        "price": "450.00"
+    },
+    {
+        "id": 48,
+        "name": "Spilla ramo di corallo",
+        "category": "Spille",
+        "price": "380.00"
+    },
+    {
+        "id": 49,
+        "name": "Spilla libellula smaltata",
+        "category": "Spille",
+        "price": "295.00"
+    },
+    {
+        "id": 50,
+        "name": "Spilla geometrica anni Trenta",
+        "category": "Spille",
+        "price": "820.00"
+    }
+]

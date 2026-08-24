@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="it">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Raff & Dory</title>
+
+    <!-- Swiper CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+     <!-- Google Fonts: Bodoni Moda (display) + Jost (corpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Jost:ital,wght@0,300..500;1,300..500&display=swap" rel="stylesheet">
+
+    <!-- CSS Custom -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar Start -->
+    <nav id="navbar" class="navbar navbar-expand-md fixed-top">
+        <div class="container-fluid collapse-color">
+            <a class="navbar-brand" href="#">
+                <img src="./assets/logo.png" alt="Logo del sito" class="img-fluid logo-custom"> <!-- logo creato da me -->
+            </a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"><i id="btncollapse" class="fa-regular fa-gem togglericon"></i></button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./prodotti/prodotti.html">Prodotti</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./aboutus/aboutus.html">Chi Siamo?</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!-- Header -->
+    <header class="container-fluid">
+        <div class="row vh-100 align-items-center header">
+            <div class="col-12">
+                <h1 class="display-1 text-center h1-custom mb-3 ">Raff & Dory</h1>
+                <div class="col-12 d-flex justify-content-center">
+                    <a href="./prodotti/prodotti.html" class="btn btn-custom">
+                        Scopri la collezione
+                    </a>
+
+                    <a href="./aboutus/aboutus.html" class="btn btn-outline-custom">
+                        Chi siamo
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Main -->
+    <main>
+        <!-- Section schede -->
+        <section class="container">
+            <div class="row justify-content-evenly">
+                <div class="col-12 col-md-5 d-flex flex-column align-items-center text-center col-custom">
+                    <i class="fa-solid fa-pen-ruler fa-2x mb-3"></i>
+                    <p class="occhiello">Il nostro laboratorio</p>
+                    <h2 class="filetto text-center">Su misura</h2>
+                    <p>Partiamo da un'idea, a volte da un disegno su un tovagliolo. Scegliamo insieme la pietra e il metallo, realizziamo un modello in cera che puoi provare al dito, e solo dopo la tua approvazione fondiamo il pezzo definitivo. Dal primo incontro alla consegna passano in media sei settimane. <strong>Il preventivo è gratuito e non impegna a nulla</strong></p>
+                </div>
+                <div class="col-12 col-md-5 d-flex flex-column align-items-center text-center col-custom">
+                    <i class="fa-solid fa-gem fa-2x mb-3"></i>
+                    <p class="occhiello">Seconda vita</p>
+                    <h2 class="filetto text-center">Restauro</h2>
+                    <p>L'anello della nonna che non entra più, la collana con la maglia spezzata, il castone che ha perso una pietra. Ripariamo, ridimensioniamo e rimontiamo gioielli di qualsiasi epoca, cercando di conservare il più possibile dell'originale. <strong>Portacelo in negozio:</strong> valutiamo insieme cosa si può fare prima di toccare qualsiasi cosa</p>
+                </div>
+
+            </div>
+        </section>
+        <!-- End Section schede -->
+
+        <!-- Section counters -->
+        <section class="container my-5 py-lg-5">
+                <div class="row align-items-center g-4 mx-0">
+
+                    <div class="col-12 col-lg-7">
+                        <div class="cornice-immagine">
+                            <img src="./assets/imm1.jpg" alt="Collana e anello in oro indossati" class="img-fluid">
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <p class="occhiello">Dal 2001</p>
+                        <h2 class="filetto mb-0">Il nostro lavoro in numeri</h2>
+
+                        <div class="riga-numero">
+                            <p class="etichetta-numero">Gioielli su misura realizzati<span id="firstNumber" class="counter-custom">0</span></p>
+                        </div>
+
+                        <div class="riga-numero">
+                            <p class="etichetta-numero">Restauri completati<span id="secondNumber" class="counter-custom">0</span></p>
+                        </div>
+
+                        <div class="riga-numero">
+                            <p class="etichetta-numero">Anni di bottega<span id="thirdNumber" class="counter-custom">0</span></p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        <!-- Section counters End -->
+
+
+
+        <!-- Section reviews -->
+        <section class="container-fluid mt-5 mx-0">
+            <div class="row justify-content-center align-items-center">
+                    <div class="col-12 mb-2 ">
+                        <p><span class="occhiello text-center">Testimonianze</span></p>
+                        <h3 class="text-center fw-bold filetto">Cosa dicono di noi</h3>
+                    </div>
+                <div class="col-12 col-md-8">
+
+                    <!-- Slider main container (principale e non va eliminata) -->
+                    <div class="swiper">
+                        <!-- Additional required wrapper -->
+                        <div class="swiper-wrapper">
+                        <!-- Le slide sono presenti nel main.js -->
+                        </div>
+                        <!-- If we need navigation buttons -->
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Section reviews End -->
+    </main>
+    <!-- End Main -->
+
+    <!-- Footer -->
+     <footer class="container-fluid">
+        <div class="row justify-content-center align-items-start mt-2 mx-0">
+            <div class="col-12 col-md-4 d-flex align-items-center justify-content-center flex-column text-center">
+                <p class="h4 fw-bold">Raff & Dory</p>
+                <p>Via benedetto croce 4, Napoli (NA),</p>
+                <p>P.IVA: 123456789</p>
+                <p>Telefono: 0000/000000</p>
+            </div>
+            <div class="col-12 col-md-4 d-flex align-items-center justify-content-center flex-column text-center ">
+                <p class="h4 fw-bold margine-custom mt-4 mt-md-0">I nostri social</p>
+
+                  <button class="buttonSocial my-2">
+                    <div class="links">
+
+                        <a href="#" class="buttonSocial-box">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="buttonSocial-box">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="#" class="buttonSocial-box">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="buttonSocial-box">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                    </div>
+                    <span>Contattaci</span>
+
+                  </button>
+
+            </div>
+            <div class="col-12 col-md-4 d-flex align-items-center justify-content-center flex-column">
+                <p class="h4 fw-bold margine-custom mt-4 mt-md-0">Informazioni generali</p>
+                <a href="#" class="custom-link-f">Termini e condizioni</a>
+                <a href="#" class="custom-link-f">Privacy Policy</a>
+                <a href="#" class="custom-link-f">Cookie Policy</a>
+            </div>
+        </div>
+     </footer>
+    <!-- End Footer -->
+
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+    <!-- Fontawesome JS -->
+    <script src="https://kit.fontawesome.com/0a58d89964.js" crossorigin="anonymous"></script>
+    <!-- Custom JS -->
+    <script src="navbar.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

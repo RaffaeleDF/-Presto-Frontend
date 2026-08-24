@@ -1,0 +1,183 @@
+/*FILTRI - accordion */
+
+.filtri-sticky{
+  position: sticky;
+  top: 130px;   /* altezza dalla navbar altrimenti starebbe incollata*/
+}
+
+.accordion-item {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--filo-chiaro);
+}
+
+  .accordion-item:last-child {
+    border-bottom: none;
+  }
+
+
+.accordion-button {
+  background-color: transparent;
+  color: var(--ottanio);
+  font-family: "Jost", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  padding: 1.1rem 0.25rem;
+}
+
+/* :not() è una pseudo-classe di negazione: seleziona gli elementi che non hanno quello che c'è dentro le parentesi. 
+Quindi .accordion-button:not(.collapsed) significa "il pulsante che non ha la classe collapsed", cioè quello del pannello NON CHIUSO, ma aperto */
+.accordion-button:not(.collapsed) {
+  background-color: transparent;
+  box-shadow: none;
+  color: var(--verderame);
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: transparent;
+}
+
+.accordion-button:focus-visible { /* Nel caso in cui usi la tastiera */
+  outline: 1px solid var(--verderame);
+  outline-offset: -2px;
+}
+
+/* La freccetta di Bootstrap ricolorata nel verderame */
+.accordion-button::after {
+  filter: grayscale(1) brightness(0.4);
+  transform: scale(0.8);
+}
+
+.accordion-body {
+  padding: 0.5rem 0.25rem 1.5rem;
+}
+
+.form-check-label { /* Quando clicco su categoria */
+  font-size: 0.9rem;
+  font-weight: 300;
+}
+
+.form-check-input:checked,.form-check-input:focus  { /* Colore dei radio button */
+  background-color: var(--verderame);
+  border-color: var(--verderame); 
+  box-shadow: none;
+}
+
+
+/* Il cursore del prezzo */
+input[type="range"] { /* Selettore in base all'attributo */
+  accent-color: var(--verderame);
+}
+
+#priceValue {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.15rem;
+  color: var(--verderame);
+}
+
+#wordInput {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--verderame);
+  border-radius: 0;
+  padding: 0.4rem 0;
+  width: 100%;
+  font-family: "Jost", sans-serif;
+  font-weight: 300;
+  color: var(--ottanio);
+}
+
+#wordInput:focus {
+  outline: none;
+  border-bottom-color: var(--verderame);
+  border-bottom: 2px solid;
+}
+
+
+/* SCHEDE PRODOTTO */
+
+#cardWrapper {
+  display: grid; /* Trasforma #cardWrapper in una CSS Grid */
+
+  /* Mette quante più colonne possibili, facendo in modo che ogni colonna sia almeno larga 210px, e distribuisce lo spazio disponibile */
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+
+  gap: 1rem; /*viene lasciato uno spazio di 1rem (normalmente 16px) tra una card e l'altra*/
+}
+
+
+.card {
+  width: auto;
+  background-color: var(--bianco);
+  background-image: none;
+  align-self: stretch;  /* Dice a un singolo elemento di allungarsi nella direzione dell'asse trasversale del suo contenitore. Mi pareggia l'altezza delle card sulla stessa riga e mi serve per allineare i bottoni dopo*/ 
+  border: 1px solid var(--filo-chiaro);
+  border-radius: 10px;
+  overflow: hidden; /* Nasconde tutto ciò che esce dai bordi dell'elemento. Mi serve per l'immagine che sennè sborderebbe */
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+
+.card:hover {
+  box-shadow: 0 18px 40px rgba(15, 45, 55, 0.10);
+  transform: translateY(-4px);
+}
+
+/* Altezza fissa e ritaglio: cosi' le schede restano allineate
+   anche con immagini di proporzioni diverse */
+.card-img-top {
+  height: 220px;
+  object-fit: cover; /*Fa entrare l'immagine completamente dentro il contenitore*/
+  border-radius: 0;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  padding: 1.4rem 1.2rem 1.6rem;
+}
+
+.card-title {
+  font-size: 1.15rem;
+  font-weight: 400;
+  margin-bottom: 0.35rem;
+}
+
+/* La categoria fa da occhiello della scheda */
+.card-text {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--verderame);
+  margin-bottom: 0.9rem;
+}
+
+.card .lead {
+  font-family: "Bodoni Moda", serif;
+  font-size: 1.25rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Bottone della scheda: solo un filetto, si riempie al passaggio */
+.btn-custom2 {
+  margin-top: auto; /* Spinge il bottone in fondo */
+  display: block;
+  background-color: transparent;
+  border: 1px solid var(--ottanio);
+  border-radius: 0;
+  color: var(--ottanio);
+  font-size: 0.7rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  padding: 0.7rem 0;
+  text-align: center;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.btn-custom2:hover {
+  background-color: var(--ottanio);
+  color: var(--bianco);
+}
